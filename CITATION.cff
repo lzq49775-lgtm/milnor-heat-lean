@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this Lean formalization in research, please cite this release."
+title: "A Lean Formalization of Root-Direction Heat-Kernel Integrals on the Milnor Tori"
+authors:
+  - name: "lzq49775-lgtm"
+version: "1.0.0"
+date-released: "2026-11-30"
+license: BSD-3-Clause
+repository-code: "https://github.com/lzq49775-lgtm/milnor-heat-lean"
+url: "https://github.com/lzq49775-lgtm/milnor-heat-lean/releases/tag/v1.0.0"
+abstract: >-
+  Lean 4 formalization of the equality, at every positive time, of the
+  heat-kernel arclength integrals along the chosen root geodesics on
+  Milnor's two flat tori. The proof matches all perpendicular frequency
+  shells using the weight distributions of two shortened binary codes.
+keywords:
+  - Lean
+  - heat kernel
+  - spectral geometry
+  - Milnor tori
+references:
+  - type: article
+    title: "Fixed-Time Heat Kernel Integrals on Flat Tori: a Finer Invariant than the Heat Trace"
+    authors:
+      - family-names: Mohades
+        given-names: Hossein
+    year: 2026
+    url: "https://arxiv.org/abs/2611.29403v1"
+  - type: article
+    title: "Eine Identität zwischen Modulformen zweiten Grades"
+    authors:
+      - family-names: Witt
+        given-names: Ernst
+    year: 1941
+    doi: "10.1007/BF02940750"
